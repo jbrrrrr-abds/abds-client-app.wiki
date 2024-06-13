@@ -16,7 +16,8 @@ clientApp(client archive app)-->|LOGIN|supabase.users[(supabase.users)]-->prismi
 
 ## Prismic:
 * Holds Design Archive and Catalog groups of entries that are displayed to the user on login
-<br>
+<br><br>
+
 ## Clients App:
 * Lives on clients.andersonsupply.com - has two main features:
 ** Design Archive - displays a gallery of all prior designs that users can make selections from and send in via submission.  This is used to let ABDS team know which out of commision designs have interest in being re-used again.
