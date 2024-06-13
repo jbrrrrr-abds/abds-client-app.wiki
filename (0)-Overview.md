@@ -14,7 +14,7 @@ clientApp(client archive app)-->|LOGIN|supabase.users[(supabase.users)]-->prismi
 * * Create a Users entry for the email address, and tie it to a Companies entry ID.  Give the Users entry a unique "handle" - typically the Company name with hyphens instead of spaces and no special characters (i.e. write out "and" instead of using an ampersand).  If the company has multiple locations with different users, include the location as part of the Company entry (home-depot-los-angeles).
 <br><br>
 
-##Prismic:
+## Prismic:
 * Holds Design Archive and Catalog groups of entries that are displayed to the user on login
 <br>
 ## Clients App:
