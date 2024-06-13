@@ -5,7 +5,14 @@ clientApp(client archive app)-->|LOGIN|supabase.users[(supabase.users)]-->prismi
 ```
 
 <br><br>
-
+## Catalogs:
+1. Client visits App at 'clients.andersonsupply.com'
+2. Client logs in with their provided email and password credentials
+3. App checks the Supabase Users database to validate their sign in info, and picks up their Prismic handle
+4. App sends the Prismic Handle to Prismic to fetch the corresponding Catalogs Page, with associate Catalog Units
+5. App loads the Client Catalogs Page using the data fetched from Prismic
+<br><br>
+## Design Archive:
 1. Client visits App at 'clients.andersonsupply.com'
 2. Client logs in with their provided email and password credentials
 3. App checks the Supabase Users database to validate their sign in info, and picks up their Prismic Page Slug
