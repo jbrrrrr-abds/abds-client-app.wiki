@@ -23,7 +23,7 @@ clientApp(client archive app)-->|LOGIN|supabase.users[(supabase.users)]-->prismi
 ** Catalogs - displays a gallery of all of the available PDFs for the Client.
 <br><br>
 
-##Catalogs:
+## Catalogs:
 1. Client visits App at 'clients.andersonsupply.com'
 2. Client logs in with their provided email and password credentials
 3. App checks the Supabase Users database to validate their sign in info, and picks up their Prismic handle
