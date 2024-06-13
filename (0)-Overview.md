@@ -6,7 +6,7 @@ clientApp(client archive app)-->|LOGIN|supabase.users[(supabase.users)]-->prismi
 
 ## Supabase:
 * 4 tables: Users, Companies, Design Submissions, *Auth Users<br>
-(* Auth Users not public facing - only used for user login)
+--Auth Users not public facing - only used for user login
 * Every User entry is associated to a Companies entry
 * Steps:
 * * Create a Supabase user login with an email address
