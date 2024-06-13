@@ -12,8 +12,9 @@ clientApp(client archive app)-->|LOGIN|supabase.users[(supabase.users)]-->prismi
 ** Create a Supabase user login with an email address
 ** Create a Companies entry for the company if one does not already exist
 ** Create a Users entry for the email address, and tie it to a Companies entry ID.  Give the Users entry a unique "handle" - typically the Company name with hyphens instead of spaces and no special characters (i.e. write out "and" instead of using an ampersand).  If the company has multiple locations with different users, include the location as part of the Company entry (home-depot-los-angeles).
-<br>
-## Prismic:
+<br><br>
+
+##Prismic:
 * Holds Design Archive and Catalog groups of entries that are displayed to the user on login
 <br>
 ## Clients App:
@@ -22,7 +23,7 @@ clientApp(client archive app)-->|LOGIN|supabase.users[(supabase.users)]-->prismi
 ** Catalogs - displays a gallery of all of the available PDFs for the Client.
 <br><br>
 
-## Catalogs:
+##Catalogs:
 1. Client visits App at 'clients.andersonsupply.com'
 2. Client logs in with their provided email and password credentials
 3. App checks the Supabase Users database to validate their sign in info, and picks up their Prismic handle
