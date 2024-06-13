@@ -9,9 +9,9 @@ clientApp(client archive app)-->|LOGIN|supabase.users[(supabase.users)]-->prismi
 --Auth Users not public facing - only used for user login
 * Every User entry is associated to a Companies entry
 * Steps:
-** Create a Supabase user login with an email address
-** Create a Companies entry for the company if one does not already exist
-** Create a Users entry for the email address, and tie it to a Companies entry ID.  Give the Users entry a unique "handle" - typically the Company name with hyphens instead of spaces and no special characters (i.e. write out "and" instead of using an ampersand).  If the company has multiple locations with different users, include the location as part of the Company entry (home-depot-los-angeles).
+* * Create a Supabase user login with an email address
+* * Create a Companies entry for the company if one does not already exist
+* * Create a Users entry for the email address, and tie it to a Companies entry ID.  Give the Users entry a unique "handle" - typically the Company name with hyphens instead of spaces and no special characters (i.e. write out "and" instead of using an ampersand).  If the company has multiple locations with different users, include the location as part of the Company entry (home-depot-los-angeles).
 <br><br>
 
 ##Prismic:
